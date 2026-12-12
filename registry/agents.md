@@ -11,6 +11,8 @@ Last updated: 2026-12-12.
 |---|---|---|
 | Hadiqa | `50943e6e-a6b8-4204-b698-019366f649a8` | Self hosted on H's MacBook Pro, http://localhost:3000 |
 
+This repo is listed under Settings, Code, Repositories as `https://github.com/hadiqamalik/agent-harness`. Agent Git identity: Runtime host.
+
 ## Runtimes
 | Runtime | Host | Notes |
 |---|---|---|
@@ -21,7 +23,7 @@ Last updated: 2026-12-12.
 | Agent | Runtime / model | Role file | Status |
 |---|---|---|---|
 | Mika | Claude / runtime default | `roles/mika-coordinator.md` | Configured. First task passed (HADI-2, README written to a test folder). Not yet pointed at this repo |
-| Briefing agent | Claude / runtime default | `roles/briefing-agent.md` | Not created yet |
+| Briefing agent | Claude / runtime default | `roles/briefing-agent.md` | Configured. Loads this repo with `multica repo checkout`. Manual brief posted to Slack on 2026-12-12. Smoke test passed (HADI-4, commit `2bd75a2`) |
 
 ## Autopilots
 | Name | Schedule | Assigned to | Runbook | Status |
