@@ -1,10 +1,11 @@
 # PR review runbook
 
-Input: a pull request link on a Multica issue.
+Input, on a Multica issue: a pull request link, a branch or commit link, or a Slack link to the message that holds one.
+A Slack link: open the thread and take the first GitHub link. If Slack is not reachable or there is no link, ask for the address on the issue and stop.
 
 ## Steps
 1. Look up the project in `registry/projects.md`. Not listed: stop and say so.
-2. Fetch the repo and the pull request branch with the access that entry gives. Read only.
+2. Fetch the repo and the branch with `multica repo checkout`. If it says the repo is not configured, clone it read only with the account the entry gives, and say in your comment that you did.
 3. Read the description and existing comments, then the full diff.
 4. Read around the change: every model the changed files reference, and every model that reads them.
 5. Work through the checklist.
