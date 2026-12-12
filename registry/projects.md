@@ -13,5 +13,12 @@ The one place projects are named. Role files and runbooks point here and never n
 - The exact Git name and email of Faizan's identity.
 - The SSH host name used for the `ifaizankhan` key, so clone addresses can be written out.
 
+## ClickUp lists
+| Work | List |
+|---|---|
+| Admin, meetings, interviews, goals docs, Polaris testing and demos | Personal, `901521139257` |
+| Internal reporting: sales dashboard, HubSpot and CRM reporting, weekly sales metrics, `dl-reporting` repo work | Internal Reporting, `1200610000012459` |
+| Client work | That client's own sprint list, one project per ticket. Find it in the workspace hierarchy |
+
 ## Adding a project
 Add one row. Nothing else in the harness changes.

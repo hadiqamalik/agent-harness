@@ -2,7 +2,7 @@
 
 Owner: H. Delivered as one Slack message to #hadiqa-test (channel ID `C0B65JTGR0Q`).
 Schedule: weekdays 9:00 AM Asia/Karachi, started by a Multica autopilot that
-creates an issue assigned to the Briefing agent. The schedule itself lives in
+creates an issue assigned to Daily Ops. The schedule itself lives in
 Multica; this file is the procedure the agent follows.
 
 ## Needs
