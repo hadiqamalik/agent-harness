@@ -1,6 +1,6 @@
 # PR requests sweep
 
-Finds pull requests waiting on H's review. Needs Slack, so it runs on an agent that has Slack connected.
+Finds pull requests waiting on H's review. Run by the PR Reviewer, which needs Slack connected in its CLI. If Slack is not reachable, say so on the issue and stop.
 
 ## Steps
 1. Read the Slack channels listed per project in `registry/projects.md`, plus H's DMs, for the last 3 days.

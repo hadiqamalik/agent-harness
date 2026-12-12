@@ -24,6 +24,7 @@ This repo is listed under Settings, Code, Repositories as `https://github.com/ha
 |---|---|---|---|
 | Mika | Claude / runtime default | `roles/mika-coordinator.md` | Configured. First task passed (HADI-2, README written to a test folder). Not yet pointed at this repo |
 | Briefing agent | Claude / runtime default | `roles/briefing-agent.md` | Configured. Loads this repo with `multica repo checkout`. Manual brief posted to Slack on 2026-12-12. Smoke test passed (HADI-4, commit `2bd75a2`) |
+| PR Reviewer | Cursor / runtime default | `roles/pr-reviewer.md` | Not created yet |
 
 ## Autopilots
 | Name | Schedule | Assigned to | Runbook | Status |
