@@ -1,6 +1,6 @@
 # Weekly meeting rename runbook
 
-Run by: Daily Ops. This is a write job. It runs only when the issue names this runbook.
+Run by: Jarvis. This is a write job. It runs only when the issue names this runbook.
 When: Saturdays 9:00 AM Asia/Karachi.
 
 ## Window

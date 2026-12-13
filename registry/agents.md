@@ -23,10 +23,10 @@ This repo is listed under Settings, Code, Repositories as `https://github.com/ha
 | Agent | Runtime / model | Role file | Status |
 |---|---|---|---|
 | Mika | Claude / runtime default | `roles/mika-coordinator.md` | Configured. First task passed (HADI-2, README written to a test folder). Not yet pointed at this repo |
-| Daily Ops  | Claude / runtime default | `roles/daily-ops.md` | Configured. Loads this repo with `multica repo checkout`.  |
+| Jarvis  | Claude / runtime default | `roles/daily-ops.md` | Configured. Loads this repo with `multica repo checkout`.  |
 | PR Reviewer | Cursor / runtime default | `roles/pr-reviewer.md` | Not created yet |
 
 ## Autopilots
 | Name | Schedule | Assigned to | Runbook | Status |
 |---|---|---|---|---|
-| Morning brief | Weekdays 9:00 AM Asia/Karachi | Daily Ops | `runbooks/morning-brief.md` | Not created yet |
+| Morning brief | Weekdays 9:00 AM Asia/Karachi | Jarvis | `runbooks/morning-brief.md` | Not created yet |

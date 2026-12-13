@@ -1,6 +1,6 @@
 # ClickUp time log runbook
 
-Run by: Daily Ops. Three stages. The issue says which stage to run.
+Run by: Jarvis. Three stages. The issue says which stage to run.
 Timezone: Asia/Karachi.
 
 Status legend: 📝 planned, not in ClickUp · 🕓 in ClickUp, no time logged · ✅ in ClickUp, time logged
