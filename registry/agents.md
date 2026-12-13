@@ -4,7 +4,7 @@ Record of what is configured in H's Multica workspace. Multica is the
 authority; check with `multica agent list` before relying on this table.
 No secrets in this file.
 
-Last updated: 2026-12-12.
+Last updated: 2026-12-13.
 
 ## Workspace
 | Name | ID | Server |
@@ -17,14 +17,15 @@ This repo is listed under Settings, Code, Repositories as `https://github.com/ha
 | Runtime | Host | Notes |
 |---|---|---|
 | Claude (Claude Code) | apps-MacBook-Pro.local | Signed in on the Claude Team plan. Runs only while Docker and the daemon are running |
-| Cursor (cursor-agent) | apps-MacBook-Pro.local | Signed in as hadiqa@datumlabs.io. No agent uses it yet |
+| Cursor (cursor-agent) | apps-MacBook-Pro.local | Signed in as hadiqa@datumlabs.io. Used by PR Reviewer |
 
 ## Agents
-| Agent | Runtime / model | Role file | Status |
-|---|---|---|---|
-| Mika | Claude / runtime default | `roles/mika-coordinator.md` | Configured. First task passed (HADI-2, README written to a test folder). Not yet pointed at this repo |
-| Jarvis  | Claude / runtime default | `roles/daily-ops.md` | Configured. Loads this repo with `multica repo checkout`.  |
-| PR Reviewer | Cursor / runtime default | `roles/pr-reviewer.md` | Not created yet |
+| Agent | Slack handle | Runtime / model | Role file | Status |
+|---|---|---|---|---|
+| Mika | None | Claude / runtime default | `roles/mika-coordinator.md` | Configured. First task passed (HADI-2, README written to a test folder). Not yet pointed at this repo |
+| Jarvis | `U0CS35BQN2E` | Claude / runtime default | `roles/daily-ops.md` | Configured. Loads this repo with `multica repo checkout` |
+| Cap | `U0CS8CLLH1S` | Claude / runtime default | `roles/cap.md` | Slack app connected. No runbooks yet |
+| PR Reviewer | None | Cursor / runtime default | `roles/pr-reviewer.md` | Configured. First review done (HADI-5) |
 
 ## Autopilots
 | Name | Schedule | Assigned to | Runbook | Status |
