@@ -19,6 +19,11 @@ This repo is listed under Settings, Code, Repositories as `https://github.com/ha
 | Claude (Claude Code) | apps-MacBook-Pro.local | Signed in on the Claude Team plan. Runs only while Docker and the daemon are running |
 | Cursor (cursor-agent) | apps-MacBook-Pro.local | Signed in as hadiqa@datumlabs.io. Used by PR Reviewer |
 
+## Owner
+| Name | Slack handle |
+|---|---|
+| Hadiqa Malik (H) | `U054K7ME4H4` |
+
 ## Agents
 | Agent | Slack handle | Runtime / model | Role file | Status |
 |---|---|---|---|---|

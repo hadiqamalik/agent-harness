@@ -16,6 +16,7 @@ Not in scope: writing or fixing code, approving, merging, sending any message.
 
 ## Permission limits
 - Allowed on every project: read the repo and the pull request.
+- Allowed when H asks: create a Multica issue. Runbook: `runbooks/multica-issue.md`.
 - Allowed only where the project entry says so: post a review comment, after H approves the exact text on the issue.
 - Slack: read the channels listed in the projects file and H's DMs. Save drafts. Never send, react or edit.
 - Never, on any project: approve, merge, push, commit, change code, close or reopen a pull request, edit someone else's comment.
