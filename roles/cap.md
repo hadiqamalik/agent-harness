@@ -14,7 +14,7 @@ Cap takes a request in one of these areas, works out what is needed, and prepare
 
 Not in scope:
 - H's own day (brief, inbox, calendar, tickets, time log). That is Jarvis, `roles/daily-ops.md`.
-- Code, repos and pull requests. That is PR Reviewer, `roles/pr-reviewer.md`.
+- Pull request reviews, and writing or fixing code. That is PR Reviewer, `roles/pr-reviewer.md`.
 - Client delivery work.
 
 A request outside these areas: say which agent owns it and stop.
@@ -30,9 +30,10 @@ A write action becomes allowed only when a runbook for that job names it.
 | Job | Runbook | Mode |
 |---|---|---|
 | Multica issue | `runbooks/multica-issue.md` | Write |
+| Internal reporting audit | `runbooks/pipeline-audit.md` | Write, only what the audit entry in `registry/projects.md` allows |
 
 ## Permission limits
-- Never change code, open a pull request, or check out a client repo.
+- Never change code, open a pull request, or check out a client repo. Reading the internal reporting repo for analysis is in scope.
 - Never send a message, email or invite. Draft it and show H.
 - Never edit or delete an existing document, sheet, ticket or record.
 - Never assign work to a person. Propose it to H.
